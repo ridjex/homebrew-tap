@@ -3,8 +3,8 @@ class Lightkeeper < Formula
 
   desc "Reviews GitHub pull requests in your name, by rules you write in plain language"
   homepage "https://github.com/ridjex/lightkeeper"
-  url "https://github.com/ridjex/lightkeeper/archive/refs/tags/v0.2.5.tar.gz"
-  sha256 "a286b9cacc454b4c86ecf0b9efdeff2982329b534f2ed509dacb7cab3a19edc2"
+  url "https://github.com/ridjex/lightkeeper/archive/refs/tags/v0.2.6.tar.gz"
+  sha256 "64020f5efb10e106470f1cfe968f0080393ae53d37fa49650953f6655667ba3d"
   license "MIT"
   head "https://github.com/ridjex/lightkeeper.git", branch: "main"
 
